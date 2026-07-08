@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "Shadowreim-mK1d.aternos.me",
+    "port": 42842,
     "version": "1.20.1",
     "try-creative": false
   },
